@@ -18,6 +18,10 @@ Human communication is more than words.
 
 We believe the next step for AI isn't simply generating better answers. It's building systems that can better understand the people they're communicating with, recognize when context changes, and respond with greater care and nuance.
 
+## Project Mori
+
+Mori is our lead product, an AI desktop companion designed around natural interaction, persistent shared experiences and user control. Mori is in development; intended capabilities are not claims of released functionality.
+
 ## What we're working toward
 
 - **Emotional understanding.** AI that pays attention to how people express themselves, not just what they type.
@@ -27,7 +31,7 @@ We believe the next step for AI isn't simply generating better answers. It's bui
 
 ## Our work on GitHub
 
-This organization is home to selected Affective projects, tools, and engineering work as they become ready to share. Our core research and systems are still in development.
+This organization is home to selected Affective projects, tools, and engineering work as they become ready to share. Our research and software engineering support Mori and the longer-term goal of human-inspired intelligence that can operate in digital and, eventually, physical environments. These are development and research objectives, not claims of demonstrated subjective experience or deployed robotic capabilities.
 
 We're building toward a future where technology understands people better, and people don't have to work so hard to be understood.
 
