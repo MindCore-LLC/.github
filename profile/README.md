@@ -1,6 +1,10 @@
 <div align="center">
 
-# Affective
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MindCore-LLC/.github/main/profile/assets/affective-banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MindCore-LLC/.github/main/profile/assets/affective-banner-light.png">
+  <img src="https://raw.githubusercontent.com/MindCore-LLC/.github/main/profile/assets/affective-banner-light.png" alt="Affective official wine and parchment brand banner" width="900">
+</picture>
 
 ### Understands. Adapts. Feels with you.
 
@@ -19,6 +23,13 @@ Building emotionally intelligent AI for people, organizations and robotics.
 We believe intelligence should be more than a model responding to a prompt. It should be able to maintain continuity across experiences, distinguish knowledge from uncertainty, adapt to changing circumstances and respond with emotional awareness.
 
 ## Unified Cognitive Ontology (UCO)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MindCore-LLC/.github/main/profile/assets/notebook-stamp-dark.png">
+    <img src="https://raw.githubusercontent.com/MindCore-LLC/.github/main/profile/assets/notebook-stamp-light.png" alt="Affective notebook study: abstract geometric knowledge structure" width="144">
+  </picture>
+</p>
 
 **Unified Cognitive Ontology (UCO)** is Affective's architecture for persistent, evidence-grounded intelligence: a unified representation of an agent's world, experiences, beliefs, emotional context, identity and actions.
 
@@ -52,6 +63,10 @@ We are developing a modular intelligence architecture in which perception, knowl
 The architecture separates cognitive decisions from execution authority. Privacy, user consent, provenance and verified outcomes are foundational design requirements. These component descriptions express engineering direction, not a claim that the complete system is deployed.
 
 ## Project Mori
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MindCore-LLC/.github/main/profile/assets/mori-icon.png" alt="Mori's wine and parchment leaf app icon" width="112">
+</p>
 
 **Mori** is our lead product and the first intended consumer of UCO: a desktop AI companion designed around natural interaction, persistent shared experiences, evolving character identity and bounded autonomy.
 
