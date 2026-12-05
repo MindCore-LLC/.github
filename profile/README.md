@@ -6,34 +6,70 @@
 
 **More human, together.**
 
+Building emotionally intelligent AI for people, organizations and robotics.
+
 </div>
 
 ---
 
-## About Affective
+## Our mission
 
-Human communication is more than words.
+**Affective LLC** is an AI research and development company building human-inspired intelligence that can understand context, communicate naturally, learn from experience and act within the world around it.
 
-**Affective LLC** is an AI research and development company working to make artificial intelligence more emotionally aware, context-sensitive, and natural to interact with.
+We believe intelligence should be more than a model responding to a prompt. It should be able to maintain continuity across experiences, distinguish knowledge from uncertainty, adapt to changing circumstances and respond with emotional awareness.
 
-We believe the next step for AI isn't simply generating better answers. It's building systems that can better understand the people they're communicating with, recognize when context changes, and respond with greater care and nuance.
+## Unified Cognitive Ontology (UCO)
+
+**Unified Cognitive Ontology (UCO)** is Affective's architecture for persistent, evidence-grounded intelligence: a unified representation of an agent's world, experiences, beliefs, emotional context, identity and actions.
+
+Designed as a Rust-native, permission-aware knowledge substrate, UCO brings together six complementary perspectives:
+
+| Dimension | Purpose |
+| :--- | :--- |
+| Semantic | What exists and how it relates |
+| Temporal | What happened and how it changes |
+| Epistemic | What is known, believed or uncertain |
+| Affective | Emotional context and its interpretation |
+| Introspective | The agent's own capabilities, limitations and experiences |
+| Causal | Why events may occur and how actions may influence outcomes |
+
+UCO is designed to support cognitive continuity, selective memory, evidence-based revision and predictive reasoning. Its advanced mechanisms remain under development and research; their effectiveness and scientific novelty are not yet established.
+
+## The Affective ecosystem
+
+We are developing a modular intelligence architecture in which perception, knowledge, cognition, expression and execution work together.
+
+| Technology | Role |
+| :--- | :--- |
+| Affective Core | Cognitive reasoning, appraisal and decision-making |
+| Affective Ontology | Unified Cognitive Ontology (UCO), memory representation and knowledge retrieval |
+| Affective Lens | Semantic visual and computer-screen perception |
+| Affective Hear | Auditory perception beyond transcription |
+| Affective Voice | Natural, expressive speech interaction |
+| Affective Act | Permission-controlled interaction with digital environments |
+| Affective Presence | Responsive character embodiment and expression |
+
+The architecture separates cognitive decisions from execution authority. Privacy, user consent, provenance and verified outcomes are foundational design requirements. These component descriptions express engineering direction, not a claim that the complete system is deployed.
 
 ## Project Mori
 
-Mori is our lead product, an AI desktop companion designed around natural interaction, persistent shared experiences and user control. Mori is in development; intended capabilities are not claims of released functionality.
+**Mori** is our lead product and the first intended consumer of UCO: a desktop AI companion designed around natural interaction, persistent shared experiences, evolving character identity and bounded autonomy.
 
-## What we're working toward
+Mori is designed to be present beyond a chat window, with local-first operation and meaningful user control. It is in development; planned capabilities are not claims of released functionality.
 
-- **Emotional understanding.** AI that pays attention to how people express themselves, not just what they type.
-- **Adaptive interactions.** Experiences that become more relevant and responsive as context evolves.
-- **Natural communication.** More fluid, expressive interactions across text and voice.
-- **Responsible design.** Privacy, user control, and measurable progress as first-class priorities.
+## Affective Research
 
-## Our work on GitHub
+Our research explores how computational systems can represent experience, preserve decision-relevant memories, reason across perspectives and adapt through new evidence.
 
-This organization is home to selected Affective projects, tools, and engineering work as they become ready to share. Our research and software engineering support Mori and the longer-term goal of human-inspired intelligence that can operate in digital and, eventually, physical environments. These are development and research objectives, not claims of demonstrated subjective experience or deployed robotic capabilities.
+We draw on cognitive science, machine learning and computer science, and prioritize reproducible experiments, rigorous baselines and measurable improvements over unsupported claims of intelligence or consciousness.
 
-We're building toward a future where technology understands people better, and people don't have to work so hard to be understood.
+## Beyond the desktop
+
+Our long-term direction extends the same intelligence architecture from personal companions to organizational applications and, eventually, physical robots. We aim to build reusable intelligence infrastructure capable of supporting digital and embodied systems without sacrificing accountability or user control.
+
+This organization hosts selected Affective engineering projects and research as they become ready to share.
+
+---
 
 <div align="center">
 
